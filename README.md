@@ -70,3 +70,12 @@
   </a>
   <br/>
 </div>
+
+## 💻 Velog
+
+<a href="https://velog.io/@jyc_20240101">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://velo-card.profilecard.workers.dev/api?name=jyc_20240101&layout=thumbnail&theme=github_dark&count=3&width=565&border_radius=13" />
+    <img src="https://velo-card.profilecard.workers.dev/api?name=jyc_20240101&layout=thumbnail&theme=github&count=3&width=565&border_radius=13" alt="jyc_20240101 velog" />
+  </picture>
+</a>
